@@ -22,6 +22,17 @@
       text-align: center;
       margin: 0 1rem;
       text-shadow: 0 0 2px #fff, 0 4px 12px rgba(0, 0, 0, 0.35);
+      animation: puls 1.6s ease-in-out infinite;
+    }
+    @keyframes puls {
+      0%, 100% {
+        transform: scale(1);
+        text-shadow: 0 0 2px #fff, 0 4px 12px rgba(0, 0, 0, 0.35);
+      }
+      50% {
+        transform: scale(1.12);
+        text-shadow: 0 0 6px #fff, 0 0 28px rgba(255, 215, 0, 0.8);
+      }
     }
   </style>
 </head>
